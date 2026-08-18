@@ -63,4 +63,7 @@
 - Pages 준비: 저장소 경로용 Vite base와 GitHub Actions 배포 워크플로 추가
 - 독립 빌드: React 19.2.6, Vite 8.2.1 의존성 및 `package-lock.json` 고정
 - 보안 검사: `npm audit --audit-level=high` 취약점 0건
-- 다음 단계: 배포 커밋 업로드 후 GitHub Pages 실행 결과 확인
+- 배포 커밋: `f2f40cd` — GitHub Actions 빌드와 deploy 작업 성공
+- 공개 주소: `https://seapi0203-cell.github.io/center-handover-dashboard/`
+- 공개 확인: HTTPS 적용, HTTP 200, 제목 `센터 운영 인수인계`, JS·CSS 저장소 경로 정상
+- 다음 단계: 실제 운영 문구 검수 후 필요한 변경을 `main`에 올리면 자동 재배포
