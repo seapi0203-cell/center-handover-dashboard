@@ -56,6 +56,8 @@
 
 - 1단계 확인: GitHub CLI 설치 및 `seapi0203-cell` 계정 로그인 정상
 - 현재 브랜치: `main`
-- 현재 상태: 첫 커밋 없음, 원격 GitHub 저장소 연결 없음
-- 공개 작업: 아직 저장소 생성·업로드·배포하지 않음
-- 다음 단계: 저장소 이름·공개 범위·커밋 작성자 확인 후 첫 커밋 준비
+- 저장소: `https://github.com/seapi0203-cell/center-handover-dashboard`
+- 첫 커밋: `b44abcb` — 프로젝트 11개 파일 업로드 완료
+- 공개 범위: PUBLIC
+- 현재 상태: `origin/main` 연결 및 동기화 완료, 사이트 배포는 아직 시작하지 않음
+- 다음 단계: GitHub Pages용 빌드 설정과 배포 워크플로 추가
