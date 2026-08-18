@@ -1,0 +1,11 @@
+{
+  "name": "center-handover-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "../03-cyworld-project/node_modules/.bin/vite --config vite.config.js",
+    "build": "../03-cyworld-project/node_modules/.bin/vite build --config vite.config.js",
+    "preview": "../03-cyworld-project/node_modules/.bin/vite preview --config vite.config.js"
+  }
+}
