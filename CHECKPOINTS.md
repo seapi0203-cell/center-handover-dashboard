@@ -60,4 +60,7 @@
 - 첫 커밋: `b44abcb` — 프로젝트 11개 파일 업로드 완료
 - 공개 범위: PUBLIC
 - 현재 상태: `origin/main` 연결 및 동기화 완료, 사이트 배포는 아직 시작하지 않음
-- 다음 단계: GitHub Pages용 빌드 설정과 배포 워크플로 추가
+- Pages 준비: 저장소 경로용 Vite base와 GitHub Actions 배포 워크플로 추가
+- 독립 빌드: React 19.2.6, Vite 8.2.1 의존성 및 `package-lock.json` 고정
+- 보안 검사: `npm audit --audit-level=high` 취약점 0건
+- 다음 단계: 배포 커밋 업로드 후 GitHub Pages 실행 결과 확인
